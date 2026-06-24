@@ -1,0 +1,5 @@
+{
+  "mode": "partial",
+  "comment": "Add kext filenames here; cocoapatcher copies from this folder into EFI/OC/Kexts",
+  "kexts": []
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "store": "COCOA-EFI-STORE",
+  "raw_base": "https://raw.githubusercontent.com/NiSeullent/COCOA-EFI-STORE/main",
+  "updated": "2026-06-24",
+  "entries": [
+    {
+      "id": "gigabyte-mu70-r9-270x",
+      "name": "GIGABYTE MU70-SU0 + AMD R9 270X (Curacao)",
+      "description": "X99 workstation, Haswell-EP Xeon, AMD GCN discrete GPU — Tahoe OCLP reference.",
+      "match": {
+        "manufacturer": ["GIGABYTE"],
+        "motherboard_contains": ["MU70"],
+        "serial": null,
+        "devices": [
+          {
+            "type": "gpu",
+            "manufacturer": "AMD",
+            "device_id": "1002-6810",
+            "subsystem_id": "E271174B"
+          },
+          {
+            "type": "cpu",
+            "manufacturer": "Intel",
+            "codename": "Haswell-EP"
+          }
+        ]
+      },
+      "tree": {
+        "Kext": ["10.x", "11", "12", "13", "14", "15", "26"],
+        "Config": ["10.x", "11", "12", "13", "14", "15", "26"],
+        "CustomPatch": ["10.x", "11", "12", "13", "14", "15", "26"]
+      }
+    },
+    {
+      "id": "generic-intel-i210",
+      "name": "Intel I210 Ethernet (8086-1533)",
+      "description": "Common Intel I210 NIC patch reference.",
+      "match": {
+        "manufacturer": null,
+        "motherboard_contains": null,
+        "serial": null,
+        "devices": [
+          {
+            "type": "network",
+            "manufacturer": "Intel",
+            "device_id": "8086-1533"
+          }
+        ]
+      },
+      "tree": {
+        "Kext": ["13", "14", "15", "26"],
+        "Config": ["13", "14", "15", "26"],
+        "CustomPatch": ["13", "14", "15", "26"]
+      }
+    }
+  ]
+}
